@@ -1,0 +1,37 @@
+[
+  {
+    "id": "iifl-internship",
+    "type": "work",
+    "role": "AI Intern",
+    "company": "IIFL Samasta Finance Ltd.",
+    "team": "Strategy Team",
+    "location": "Bengaluru, India",
+    "startDate": "2025-01",
+    "endDate": "2025-06",
+    "duration": "6 Months",
+    "description": "Solo-delivered two production-grade AI systems for the Strategy Team, handling end-to-end architecture, development, and deployment.",
+    "achievements": [
+      "Delivered two production-grade AI systems as a solo contributor — Employee Grievance Management System and Meetings AI",
+      "Engineered a scalable grievance management platform using FastAPI, SQLite, and LiveKit voice agents with asynchronous processing and modular backend architecture",
+      "Developed an AI-powered meeting intelligence system that converts physical meeting discussions into Minutes of Meeting, summaries, and action items"
+    ],
+    "techStack": ["FastAPI", "SQLite", "LiveKit", "Python", "AI/ML"]
+  },
+  {
+    "id": "rvce-education",
+    "type": "education",
+    "role": "B.E. in Artificial Intelligence & Machine Learning",
+    "company": "RV College of Engineering (RVCE)",
+    "location": "Bengaluru, Karnataka",
+    "startDate": "2023-07",
+    "endDate": "Present",
+    "duration": "2023 – Present",
+    "description": "Pursuing Bachelor of Engineering with a strong focus on AI/ML fundamentals, data structures, and systems design.",
+    "achievements": [
+      "CGPA: 8.97 / 10.0",
+      "Coursework: Data Structures & Algorithms, Computer Networks, Database Management Systems",
+      "Solved 150+ DSA problems across competitive programming platforms"
+    ],
+    "techStack": ["DSA", "Computer Networks", "DBMS", "AI/ML"]
+  }
+]
