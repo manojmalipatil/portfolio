@@ -1,0 +1,73 @@
+Manoj Malipatil
+
+Location: Bengaluru, Karnataka, India Phone: +91 7353237775 Email:
+manojmalipatil2@gmail.com LinkedIn: linkedin.com/in/manoj-malipatil
+GitHub: manojmalipatil
+
+OBJECTIVE Aspiring Software Engineer skilled in backend development,
+scalable distributed systems, real-time data processing, and AI-powered
+applications. Passionate about building reliable, high-performance
+software systems leveraging data analytics and machine learning.
+
+EDUCATION RV College of Engineering (RVCE), Bengaluru, Karnataka
+Bachelor of Engineering in Artificial Intelligence and Machine Learning
+Duration: July 2023 – Present CGPA: 8.97/10.0 Relevant Coursework: -
+Data Structures & Algorithms - Computer Networks - Database Management
+Systems - Solved 150+ DSA problems
+
+INTERNSHIP IIFL Samasta Finance Ltd. | Strategy Team Role: AI Intern
+Duration: 6 Months
+
+Achievements: - Delivered two production-grade AI systems as a solo
+contributor: 1. Employee Grievance Management System 2. Meetings AI -
+Engineered a scalable grievance management platform using FastAPI,
+SQLite, and LiveKit voice agents with asynchronous processing and
+modular backend architecture. - Developed an AI-powered meeting
+intelligence system that converts physical meeting discussions into
+Minutes of Meeting (MoM), summaries, and action items.
+
+TECHNICAL PROJECTS
+
+1.  V.E.C.T.O.R. (Velocity-Enhanced Clustering and Transactional Outlier
+    Recognition) – 2025
+
+-   Hybrid anomaly detection pipeline using Isolation Forest, HDBSCAN,
+    and Trimmed K-Means.
+-   Built dashboards for transaction monitoring and anomaly analytics.
+-   Published Patent (Application No. 202541077457, Filed Aug 2025).
+
+2.  AI-Powered Virtual Interview Simulator – 2025 Tech Stack: React,
+    FastAPI, BERT, LLaMA 3.2 (7B), NLP, Machine Learning
+
+Highlights: - End-to-end interview simulation platform. - BERT-based
+candidate evaluation. - Personalized AI feedback using LLaMA 3.2.
+
+3.  Multi-Agent Supply Chain Disruption Mitigation System – 2026 Tech
+    Stack: FastAPI, LangGraph, PostgreSQL, React, LLM
+
+Highlights: - Multi-agent AI system for detecting supply chain
+disruptions. - Autonomous impact assessment and mitigation planning. -
+Digital twin dashboard for real-time visualization.
+
+TECHNICAL SKILLS
+
+Programming Languages: - Java - Python - JavaScript
+
+Frameworks & Technologies: - FastAPI - Node.js - Express.js - REST
+APIs - Streamlit - OpenCV
+
+Machine Learning & AI: - XGBoost - BERT - LLaMA - Scikit-learn -
+Computer Vision
+
+Databases: - MongoDB - SQL - Redis (Streams)
+
+Tools: - Git - GitHub - Cloudflare
+
+LEADERSHIP & EXTRACURRICULAR ACTIVITIES
+
+Team Leader – Chimera Racing (EV Team) - Led HR operations for a 50+
+member team. - Managed recruitment, coordination, and conflict
+resolution.
+
+Rotaract Club of RVCE - Organised and executed large-scale flagship
+events. - Strengthened teamwork and event management skills.

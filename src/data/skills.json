@@ -1,0 +1,22 @@
+[
+  {
+    "category": "Languages",
+    "items": ["Java", "Python", "JavaScript"]
+  },
+  {
+    "category": "Frameworks & Runtime",
+    "items": ["FastAPI", "Node.js", "Express.js", "REST APIs", "Streamlit", "OpenCV"]
+  },
+  {
+    "category": "Machine Learning & AI",
+    "items": ["XGBoost", "BERT", "LLaMA", "Scikit-learn", "Computer Vision", "NLP", "LangGraph"]
+  },
+  {
+    "category": "Databases",
+    "items": ["MongoDB", "SQL", "PostgreSQL", "SQLite", "Redis"]
+  },
+  {
+    "category": "Tools & Infrastructure",
+    "items": ["Git", "GitHub", "Cloudflare", "LiveKit"]
+  }
+]

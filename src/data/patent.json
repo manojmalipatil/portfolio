@@ -1,0 +1,8 @@
+{
+  "title": "V.E.C.T.O.R. — Velocity-Enhanced Clustering and Transactional Outlier Recognition",
+  "applicationNumber": "202541077457",
+  "filingDate": "August 2025",
+  "status": "Published",
+  "description": "A hybrid anomaly detection pipeline combining Isolation Forest, HDBSCAN, and Trimmed K-Means for real-time financial transaction monitoring and outlier recognition.",
+  "authority": "Indian Patent Office"
+}

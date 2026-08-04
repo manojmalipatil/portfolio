@@ -1,0 +1,23 @@
+[
+  {
+    "label": "Projects Built",
+    "value": 6,
+    "suffix": "+"
+  },
+  {
+    "label": "DSA Problems",
+    "value": 150,
+    "suffix": "+"
+  },
+  {
+    "label": "CGPA",
+    "value": 8.97,
+    "suffix": "",
+    "decimals": 2
+  },
+  {
+    "label": "Patent Filed",
+    "value": 1,
+    "suffix": ""
+  }
+]

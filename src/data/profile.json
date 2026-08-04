@@ -10,5 +10,13 @@
   "linkedin": "manoj-malipatil",
   "resumeUrl": "/Manoj_Malipatil_Resume.pdf",
   "avatarInitials": "MM",
-  "availability": "Open to opportunities"
+  "avatarUrl": "/manoj.jpg",
+  "availability": "Open to opportunities",
+  "education": {
+    "role": "B.E. in Artificial Intelligence & Machine Learning",
+    "company": "RV College of Engineering (RVCE)",
+    "location": "Bengaluru, Karnataka",
+    "duration": "2023 – Present",
+    "cgpa": "8.97 / 10.0"
+  }
 }

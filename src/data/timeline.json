@@ -1,0 +1,38 @@
+[
+  {
+    "year": "2023",
+    "title": "Started B.E. at RVCE",
+    "description": "Began Bachelor of Engineering in AI & Machine Learning at RV College of Engineering, Bengaluru.",
+    "type": "education"
+  },
+  {
+    "year": "2025",
+    "title": "AI Internship at IIFL Samasta",
+    "description": "Solo-delivered two production AI systems — Employee Grievance Management and Meetings AI — during a 6-month internship.",
+    "type": "work"
+  },
+  {
+    "year": "2025",
+    "title": "Built V.E.C.T.O.R.",
+    "description": "Developed a hybrid anomaly detection pipeline for financial transaction monitoring.",
+    "type": "project"
+  },
+  {
+    "year": "2025",
+    "title": "Patent Published",
+    "description": "Filed and published patent (Application No. 202541077457) for the V.E.C.T.O.R. anomaly detection system.",
+    "type": "achievement"
+  },
+  {
+    "year": "2025",
+    "title": "AI Interview Simulator",
+    "description": "Built an end-to-end interview simulation platform with BERT evaluation and LLaMA-powered feedback.",
+    "type": "project"
+  },
+  {
+    "year": "2026",
+    "title": "Multi-Agent Supply Chain System",
+    "description": "Engineered a multi-agent AI system for supply chain disruption detection with digital twin visualization.",
+    "type": "project"
+  }
+]

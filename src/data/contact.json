@@ -1,0 +1,18 @@
+{
+  "heading": "Get in Touch",
+  "description": "I'm currently open to new opportunities and interesting collaborations. Whether you have a question, a project idea, or just want to connect — my inbox is always open.",
+  "cta": "Say Hello",
+  "email": "manojmalipatil2@gmail.com",
+  "socials": [
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/manojmalipatil",
+      "handle": "@manojmalipatil"
+    },
+    {
+      "platform": "LinkedIn",
+      "url": "https://linkedin.com/in/manoj-malipatil",
+      "handle": "Manoj Malipatil"
+    }
+  ]
+}
