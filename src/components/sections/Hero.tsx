@@ -172,6 +172,7 @@ export default function Hero() {
                 href={profile.resumeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
+                download
                 className="inline-flex items-center gap-2 bg-[var(--color-bg-secondary)] hover:bg-[var(--color-bg-tertiary)] text-[var(--color-text-primary)] uppercase font-mono text-xs sm:text-sm tracking-wider px-6 py-3 rounded-xl transition-all duration-300 border border-[var(--color-border)] hover:border-[var(--color-border-hover)] font-medium"
               >
                 <span>RESUME</span>

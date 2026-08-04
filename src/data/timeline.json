@@ -6,6 +6,12 @@
     "type": "education"
   },
   {
+    "year": "2024",
+    "title": "W.A.N.T.E.D Crime Intelligence",
+    "description": "Built vectorized crime profile modeling & nationwide deviance trend analysis system using cuML and Sentence Transformers.",
+    "type": "project"
+  },
+  {
     "year": "2025",
     "title": "AI Internship at IIFL Samasta",
     "description": "Solo-delivered two production AI systems — Employee Grievance Management and Meetings AI — during a 6-month internship.",
@@ -14,7 +20,7 @@
   {
     "year": "2025",
     "title": "Built V.E.C.T.O.R.",
-    "description": "Developed a hybrid anomaly detection pipeline for financial transaction monitoring.",
+    "description": "Developed a hybrid anomaly detection pipeline (Isolation Forest, HDBSCAN, Trimmed K-Means) for financial transaction monitoring.",
     "type": "project"
   },
   {
@@ -25,14 +31,62 @@
   },
   {
     "year": "2025",
-    "title": "AI Interview Simulator",
-    "description": "Built an end-to-end interview simulation platform with BERT evaluation and LLaMA-powered feedback.",
+    "title": "AI Virtual Interview Simulator",
+    "description": "Built an end-to-end interview simulation platform with BERT candidate scoring and LLaMA 3.2 feedback.",
+    "type": "project"
+  },
+  {
+    "year": "2025",
+    "title": "Intelligent RAG Retrieval",
+    "description": "Engineered context-aware retrieval-augmented generation framework with vector embeddings and LLM integration.",
+    "type": "project"
+  },
+  {
+    "year": "2025",
+    "title": "Lifestyle Index B2B Platform",
+    "description": "Architected B2B API-as-a-Service health risk scoring platform with rate limiting and analytics for IIFL Samasta.",
+    "type": "project"
+  },
+  {
+    "year": "2025",
+    "title": "Meetings AI Assistant",
+    "description": "Created an AI assistant for transcribing meeting discussions, generating MoM summaries, and tracking action items.",
     "type": "project"
   },
   {
     "year": "2026",
     "title": "Multi-Agent Supply Chain System",
-    "description": "Engineered a multi-agent AI system for supply chain disruption detection with digital twin visualization.",
+    "description": "Engineered a multi-agent AI system for autonomous supply chain disruption detection and mitigation with a digital twin dashboard.",
+    "type": "project"
+  },
+  {
+    "year": "2026",
+    "title": "Adaptive Pedagogy Engine",
+    "description": "Built an intelligent platform analyzing student learning behavior to optimize teaching strategies and academic outcomes.",
+    "type": "project"
+  },
+  {
+    "year": "2026",
+    "title": "AeroWeight Data Gravity Engine",
+    "description": "Designed an explainable AI data gravity engine to optimize multi-cloud compute routing based on movement costs and latency.",
+    "type": "project"
+  },
+  {
+    "year": "2026",
+    "title": "SmartCerv Diagnostics",
+    "description": "Developed a portable AI-assisted cervical cancer screening solution fusing ConvNeXt image classification and electrical impedance spectroscopy.",
+    "type": "project"
+  },
+  {
+    "year": "2026",
+    "title": "ChannelIQ Marketing AI",
+    "description": "Created an AI-powered omnichannel customer journey orchestration platform with real-time attribution and predictive analytics.",
+    "type": "project"
+  },
+  {
+    "year": "2026",
+    "title": "Employee Grievance Voice Agent",
+    "description": "Built a multilingual conversational AI voice agent with LiveKit for automated grievance collection and HR ticket routing.",
     "type": "project"
   }
 ]

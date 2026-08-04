@@ -28,6 +28,7 @@ export interface Experience {
   description: string;
   achievements: string[];
   techStack: string[];
+  certificateUrl?: string;
 }
 
 export interface Project {

@@ -15,6 +15,7 @@
       "Engineered a scalable grievance management platform using FastAPI, SQLite, and LiveKit voice agents with asynchronous processing and modular backend architecture",
       "Developed an AI-powered meeting intelligence system that converts physical meeting discussions into Minutes of Meeting, summaries, and action items"
     ],
-    "techStack": ["FastAPI", "SQLite", "LiveKit", "Python", "AI/ML"]
+    "techStack": ["FastAPI", "SQLite", "LiveKit", "Python", "AI/ML"],
+    "certificateUrl": "/IIFL_Samasta_Internship_Certificate.pdf"
   }
 ]

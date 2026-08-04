@@ -91,16 +91,35 @@ export default function Experience() {
                       </ul>
                     )}
 
-                    {exp.techStack.length > 0 && (
-                      <div className="flex flex-wrap gap-2 pt-4 border-t border-[var(--color-border)]">
-                        {exp.techStack.map((tech) => (
-                          <span
-                            key={tech}
-                            className="bg-[var(--color-accent)]/10 text-[var(--color-accent)] border border-[var(--color-accent)]/20 text-xs px-3 py-1 rounded-full font-mono transition-colors hover:bg-[var(--color-accent)]/20"
+                    {(exp.techStack.length > 0 || exp.certificateUrl) && (
+                      <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pt-4 border-t border-[var(--color-border)]">
+                        {exp.techStack.length > 0 ? (
+                          <div className="flex flex-wrap gap-2">
+                            {exp.techStack.map((tech) => (
+                              <span
+                                key={tech}
+                                className="bg-[var(--color-accent)]/10 text-[var(--color-accent)] border border-[var(--color-accent)]/20 text-xs px-3 py-1 rounded-full font-mono transition-colors hover:bg-[var(--color-accent)]/20"
+                              >
+                                {tech}
+                              </span>
+                            ))}
+                          </div>
+                        ) : <div />}
+
+                        {exp.certificateUrl && (
+                          <a
+                            href={exp.certificateUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            download
+                            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[var(--color-accent)]/10 hover:bg-[var(--color-accent)]/20 text-[var(--color-accent)] border border-[var(--color-accent)]/30 text-xs font-mono font-semibold uppercase tracking-wider transition-all duration-300 hover:shadow-[0_0_15px_rgba(59,130,246,0.3)] shrink-0"
                           >
-                            {tech}
-                          </span>
-                        ))}
+                            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                            </svg>
+                            <span>GET CERTIFICATE</span>
+                          </a>
+                        )}
                       </div>
                     )}
                   </div>

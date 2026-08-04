@@ -12,7 +12,13 @@
       "Built interactive dashboards for transaction monitoring and anomaly analytics",
       "Published Patent — Application No. 202541077457, Filed August 2025"
     ],
-    "techStack": ["Python", "Scikit-learn", "HDBSCAN", "Streamlit", "Pandas"],
+    "techStack": [
+      "Python",
+      "Scikit-learn",
+      "HDBSCAN",
+      "Streamlit",
+      "Pandas"
+    ],
     "featured": true,
     "links": {
       "github": "https://github.com/manojmalipatil"
@@ -31,7 +37,14 @@
       "BERT-based candidate response evaluation with scoring and analysis",
       "Personalized AI feedback and improvement suggestions using LLaMA 3.2 (7B)"
     ],
-    "techStack": ["React", "FastAPI", "BERT", "LLaMA 3.2", "NLP", "Machine Learning"],
+    "techStack": [
+      "React",
+      "FastAPI",
+      "BERT",
+      "LLaMA 3.2",
+      "NLP",
+      "Machine Learning"
+    ],
     "featured": true,
     "links": {
       "github": "https://github.com/manojmalipatil"
@@ -50,7 +63,250 @@
       "Autonomous impact assessment and mitigation planning with LLM-powered agents",
       "Digital twin dashboard for real-time visualization and monitoring"
     ],
-    "techStack": ["FastAPI", "LangGraph", "PostgreSQL", "React", "LLM"],
+    "techStack": [
+      "FastAPI",
+      "LangGraph",
+      "PostgreSQL",
+      "React",
+      "LLM"
+    ],
+    "featured": true,
+    "links": {
+      "github": "https://github.com/manojmalipatil"
+    }
+  },
+  {
+    "id": "adaptive-pedagogy-engine",
+    "title": "Adaptive Pedagogy Engine",
+    "subtitle": "AI-powered personalized learning and teaching optimization platform",
+    "year": 2026,
+    "category": "EdTech / AI",
+    "summary": "An intelligent platform that analyzes student performance and learning behavior to recommend personalized teaching strategies and improve academic outcomes.",
+    "description": "The Adaptive Pedagogy Engine leverages AI and learning analytics to understand individual student performance, identify learning gaps, and recommend personalized instructional strategies. It provides educators with actionable insights, adaptive learning pathways, and classroom analytics to enhance engagement and improve academic performance at scale.",
+    "highlights": [
+      "AI-driven personalized learning recommendations for every student",
+      "Performance analytics with adaptive teaching strategy suggestions",
+      "Interactive dashboards for educators to monitor student progress and engagement"
+    ],
+    "techStack": [
+      "Python",
+      "FastAPI",
+      "React",
+      "PostgreSQL",
+      "LLM",
+      "Machine Learning"
+    ],
+    "featured": true,
+    "links": {
+      "github": "https://github.com/manojmalipatil"
+    }
+  },
+  {
+    "id": "gravity-scoring-engine",
+    "title": "AeroWeight",
+    "subtitle": "An Intelligent Data Gravity Engine for Multi-Cloud Compute Routing",
+    "year": 2026,
+    "category": "AI/ML",
+    "summary": "An explainable AI scoring engine that combines multiple predictive factors into a unified confidence and risk score.",
+    "description": "AeroWeight is an intelligent orchestration engine that routes computational workloads across multiple cloud providers by modeling data gravity-the tendency of data to attract processing. The system analyzes data location, volume, movement costs, network latency, and compute pricing to make optimal placement decisions using reinforcement learning.",
+    "highlights": [
+      "Multi-factor weighted AI scoring with explainable outputs",
+      "Confidence estimation and interpretable decision framework",
+      "Modular architecture adaptable across multiple domains"
+    ],
+    "techStack": [
+      "Python",
+      "FastAPI",
+      "Machine Learning",
+      "Explainable AI",
+      "PostgreSQL"
+    ],
+    "featured": true,
+    "links": {
+      "github": "https://github.com/manojmalipatil"
+    }
+  },
+  {
+    "id": "smartcerv",
+    "title": "SmartCerv",
+    "subtitle": "AI-assisted cervical cancer screening using multimodal diagnostics",
+    "year": 2026,
+    "category": "Healthcare AI",
+    "summary": "Portable AI-powered cervical cancer screening system combining deep learning image analysis with impedance-based risk assessment.",
+    "description": "SmartCerv is a portable AI-enabled cervical cancer screening solution that integrates deep learning image analysis with electrical impedance spectroscopy to provide an explainable cervical cancer risk score. Built for low-resource healthcare settings, the system delivers rapid, affordable, and accessible screening with clinician-friendly visual explanations.",
+    "highlights": [
+      "ConvNeXt-based cervical image classification with explainable AI",
+      "Multimodal fusion of optical imaging and impedance spectroscopy",
+      "Portable screening solution designed for primary healthcare centers"
+    ],
+    "techStack": [
+      "PyTorch",
+      "ConvNeXt",
+      "Grad-CAM",
+      "FastAPI",
+      "React",
+      "Python"
+    ],
+    "featured": true,
+    "links": {
+      "github": "https://github.com/manojmalipatil"
+    }
+  },
+  {
+    "id": "intelligent-rag-retrieval",
+    "title": "Intelligent RAG Retrieval",
+    "subtitle": "Context-aware retrieval augmented generation system",
+    "year": 2025,
+    "category": "Generative AI",
+    "summary": "Advanced Retrieval-Augmented Generation framework for accurate document understanding and AI-assisted knowledge retrieval.",
+    "description": "An enterprise-ready Retrieval-Augmented Generation (RAG) system that combines semantic search, vector databases, and large language models to retrieve highly relevant information from domain-specific knowledge bases. The system improves factual accuracy, minimizes hallucinations, and provides context-aware responses for enterprise applications.",
+    "highlights": [
+      "Semantic document retrieval using vector embeddings",
+      "Context-aware response generation with LLM integration",
+      "Scalable architecture supporting enterprise knowledge bases"
+    ],
+    "techStack": [
+      "LangChain",
+      "ChromaDB",
+      "FastAPI",
+      "OpenAI",
+      "Python",
+      "LLM"
+    ],
+    "featured": true,
+    "links": {
+      "github": "https://github.com/manojmalipatil"
+    }
+  },
+  {
+    "id": "channeliq",
+    "title": "ChannelIQ",
+    "subtitle": "AI-powered omnichannel customer journey orchestration platform",
+    "year": 2026,
+    "category": "Marketing AI",
+    "summary": "AI platform for orchestrating omnichannel customer journeys with real-time attribution and performance analytics.",
+    "description": "ChannelIQ is an intelligent marketing intelligence platform that unifies customer interactions across multiple digital channels. Using AI-driven attribution models and predictive analytics, it optimizes customer journeys, measures campaign effectiveness in real time, and provides actionable recommendations to maximize engagement and conversion.",
+    "highlights": [
+      "Real-time omnichannel customer journey orchestration",
+      "AI-powered KPI attribution and campaign performance analytics",
+      "Predictive insights for marketing optimization and customer engagement"
+    ],
+    "techStack": [
+      "React",
+      "FastAPI",
+      "PostgreSQL",
+      "Python",
+      "Machine Learning",
+      "LLM"
+    ],
+    "featured": true,
+    "links": {
+      "github": "https://github.com/manojmalipatil"
+    }
+  },
+  {
+    "id": "employee-grievance-voice-agent",
+    "title": "Employee Grievance Collection Voice Agent",
+    "subtitle": "Multilingual AI voice agent for automated employee grievance management",
+    "year": 2026,
+    "category": "Conversational AI",
+    "summary": "An AI-powered multilingual voice agent that automates employee grievance collection, ticket generation, and HR workflow management.",
+    "description": "Employee Grievance Collection Voice Agent is an enterprise-grade conversational AI solution that enables employees to report grievances through natural voice conversations. The system supports multiple Indian languages, transcribes conversations in real time, summarizes complaints using LLMs, automatically categorizes issues, generates tickets, and routes them to HR teams through an intelligent dashboard with escalation workflows.",
+    "highlights": [
+      "Multilingual AI voice conversations with real-time speech recognition",
+      "Automatic grievance summarization, categorization, and ticket creation",
+      "HR dashboard with assignment, escalation, and analytics capabilities"
+    ],
+    "techStack": [
+      "FastAPI",
+      "LiveKit",
+      "Groq",
+      "Ollama",
+      "SQLite",
+      "React",
+      "LLM"
+    ],
+    "featured": true,
+    "links": {
+      "github": "https://github.com/manojmalipatil"
+    }
+  },
+  {
+    "id": "lifestyle-index",
+    "title": "Lifestyle Index",
+    "subtitle": "Lifestyle Index - B2B API-as-Service Risk Scoring Platform",
+    "year": 2025,
+    "category": "Healthcare AI",
+    "summary": "An intelligent platform that evaluates lifestyle habits to generate a comprehensive wellness score and personalized recommendations.",
+    "description": "Lifestyle Index is a B2B API-as-Service platform built at IIFL Samasta that exposes proprietary risk scores to external partner companies. The system features a FastAPI gateway with API key authentication, background scoring jobs, rate limiting, and comprehensive analytics. It includes admin dashboards for monitoring partner usage, dynamic score cards for risk visualization, and an interactive UI/UX for internal stakeholders.",
+    "highlights": [
+      "Comprehensive lifestyle and wellness scoring framework",
+      "Personalized health recommendations powered by AI",
+      "Interactive analytics dashboard for long-term habit tracking"
+    ],
+    "techStack": [
+      "Python",
+      "FastAPI",
+      "React",
+      "PostgreSQL",
+      "Machine Learning"
+    ],
+    "featured": true,
+    "links": {
+      "github": "https://github.com/manojmalipatil"
+    }
+  },
+  {
+    "id": "meetings-ai",
+    "title": "Meetings AI",
+    "subtitle": "AI assistant for intelligent meeting transcription and insights",
+    "year": 2025,
+    "category": "Generative AI",
+    "summary": "An AI meeting assistant that records, transcribes, summarizes, and extracts actionable insights from meetings.",
+    "description": "Meetings AI is an intelligent meeting assistant designed to automate meeting documentation and collaboration. It captures conversations, generates highly accurate transcripts, creates concise AI-powered summaries, identifies key discussion points, extracts action items, and enables semantic search across past meetings, helping teams improve productivity and knowledge management.",
+    "highlights": [
+      "Automatic meeting transcription with AI-generated summaries",
+      "Action item extraction and intelligent meeting insights",
+      "Semantic search across historical meeting records"
+    ],
+    "techStack": [
+      "FastAPI",
+      "React",
+      "Whisper",
+      "LLM",
+      "PostgreSQL",
+      "Python"
+    ],
+    "featured": true,
+    "links": {
+      "github": "https://github.com/manojmalipatil"
+    }
+  },
+  {
+    "id": "W.A.N.T.E.D",
+    "title": "W.A.N.T.E.D",
+    "subtitle": "Watch and Analyze Nationwide Trends in Evolving Deviance",
+    "year": 2024,
+    "category": "Crime Intelligence",
+    "summary": "Vectorized crime profile modeling treating crime patterns as structured entities.",
+    "description": "W.A.N.T.E.D is a cloud-native system built to analyze, visualize, and forecast crime evolution patterns across India using AI models, geospatial tools, and real-time data pipelines. It introduces the concept of a 'Crime Genome' – vectorized crime profile modeling that treats crime patterns as structured, analyzable entities rather than raw event logs.",
+    "highlights": [
+      "Vectorized crime profile modeling treating crime patterns as structured entities.",
+      "Population-linked crime analysis.",
+      "Using Sentence Transformers for semantic crime search.",
+      "cuML/cuDF for high-performance analysis.",
+      "Heatmaps and network graphs via Folium."
+    ],
+    "techStack": [
+      "FastAPI",
+      "MongoDB",
+      "Firebase",
+      "Sentence Transformers",
+      "cuML",
+      "Python",
+      "cuDF",
+      "Folium"
+    ],
     "featured": true,
     "links": {
       "github": "https://github.com/manojmalipatil"
