@@ -83,13 +83,13 @@ export default function About() {
         <div className="md:col-span-2 flex flex-col items-center md:items-end space-y-8 mt-4 md:mt-0">
           {/* Profile Photo Card */}
           <motion.div variants={itemVariants} className="relative rounded-2xl p-1 bg-gradient-to-br from-[var(--color-accent)]/50 via-[var(--color-accent)]/20 to-transparent shadow-[0_0_40px_rgba(59,130,246,0.25)] group">
-            <div className="w-60 h-60 sm:w-64 sm:h-64 rounded-2xl bg-[var(--color-bg-primary)] shadow-2xl relative z-10 overflow-hidden border border-[var(--color-border)]">
+            <div className="w-64 sm:w-72 h-[340px] sm:h-[380px] rounded-2xl bg-[var(--color-bg-primary)] shadow-2xl relative z-10 overflow-hidden border border-[var(--color-border)]">
               <img
-                src={profile.avatarUrl || "/manoj.jpg"}
+                src={profile.avatarUrl || "/manoj.png"}
                 alt={profile.name}
-                className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-102"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-bg-primary)]/80 via-transparent to-transparent opacity-70"></div>
+              <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-bg-primary)]/80 via-transparent to-transparent opacity-60"></div>
               <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs font-mono text-[var(--color-text-primary)] z-20">
                 <span className="px-2.5 py-1 rounded-md bg-black/70 backdrop-blur-md border border-white/10 font-semibold">{profile.name}</span>
                 <span className="px-2 py-1 rounded-md bg-[var(--color-accent)]/80 text-white font-mono text-[10px]">AI / BE</span>
