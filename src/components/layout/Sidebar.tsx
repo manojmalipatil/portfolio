@@ -101,13 +101,6 @@ export default function Sidebar({ onCommandPaletteOpen }: SidebarProps) {
         </nav>
 
         <div className="p-8 mt-auto flex flex-col gap-2">
-          <div className="flex items-center gap-2 text-xs text-[var(--color-text-tertiary)] opacity-60">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="w-4 h-4">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-              <path strokeLinecap="round" strokeLinejoin="round" d="M12 8v4l3 3" />
-            </svg>
-            <span>CYBER SYSTEM</span>
-          </div>
           <button
             onClick={onCommandPaletteOpen}
             className="text-left text-xs text-[var(--color-text-tertiary)] font-mono hover:text-[var(--color-text-primary)] transition-colors"
