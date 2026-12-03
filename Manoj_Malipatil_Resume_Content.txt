@@ -11,7 +11,7 @@ software systems leveraging data analytics and machine learning.
 
 EDUCATION RV College of Engineering (RVCE), Bengaluru, Karnataka
 Bachelor of Engineering in Artificial Intelligence and Machine Learning
-Duration: July 2023 – Present CGPA: 8.97/10.0 Relevant Coursework: -
+Duration: July 2023 – Present CGPA: 9.0/10.0 Relevant Coursework: -
 Data Structures & Algorithms - Computer Networks - Database Management
 Systems - Solved 150+ DSA problems
 
